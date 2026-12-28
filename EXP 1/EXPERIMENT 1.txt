@@ -1,0 +1,105 @@
+Windows PowerShell
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+PS C:\Users\pragathreddy> ipconfig
+
+Windows IP Configuration
+
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . : mshome.net
+   Link-local IPv6 Address . . . . . : fe80::338d:4790:4c6:849a%6
+   IPv4 Address. . . . . . . . . . . : 192.168.137.130
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : 192.168.137.1
+PS C:\Users\pragathreddy> ipconfig
+
+Windows IP Configuration
+
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . : mshome.net
+   Link-local IPv6 Address . . . . . : fe80::338d:4790:4c6:849a%6
+   IPv4 Address. . . . . . . . . . . : 192.168.137.130
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : 192.168.137.1
+PS C:\Users\pragathreddy> ping 127.0.0.1
+
+Pinging 127.0.0.1 with 32 bytes of data:
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 127.0.0.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+PS C:\Users\pragathreddy> ping 192.0.0.1.1
+Ping request could not find host 192.0.0.1.1. Please check the name and try again.
+PS C:\Users\pragathreddy> ping 192.168.1.1
+
+Pinging 192.168.1.1 with 32 bytes of data:
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+
+Ping statistics for 192.168.1.1:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),
+PS C:\Users\pragathreddy> ping 8.8.8.8
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=81ms TTL=114
+Reply from 8.8.8.8: bytes=32 time=138ms TTL=114
+Reply from 8.8.8.8: bytes=32 time=185ms TTL=114
+Reply from 8.8.8.8: bytes=32 time=47ms TTL=114
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 47ms, Maximum = 185ms, Average = 112ms
+PS C:\Users\pragathreddy> nslookup google.com
+Server:  SHEKHAR-YADAV
+Address:  fe80::5fbe:1263:aabb:32d9
+
+DNS request timed out.
+    timeout was 2 seconds.
+Non-authoritative answer:
+DNS request timed out.
+    timeout was 2 seconds.
+Name:    google.com
+Addresses:  192.178.174.113
+          192.178.174.138
+          192.178.174.101
+          192.178.174.100
+          192.178.174.102
+          192.178.174.139
+
+PS C:\Users\pragathreddy> tracert google.com
+
+Tracing route to google.com [192.178.174.113]
+over a maximum of 30 hops:
+
+  1    38 ms     *       24 ms  SHEKHAR-YADAV.mshome.net [192.168.137.1]
+  2  SHEKHAR-YADAV.mshome.net [192.168.137.1]  reports: Destination net unreachable.
+
+Trace complete.
+PS C:\Users\pragathreddy> getmac
+
+Physical Address    Transport Name
+=================== ==========================================================
+D8-12-65-09-0C-0B   \Device\Tcpip_{50808B7D-5C87-433E-BAA2-3858033890B9}
+PS C:\Users\pragathreddy>
